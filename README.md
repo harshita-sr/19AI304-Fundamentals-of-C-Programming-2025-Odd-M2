@@ -56,7 +56,41 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    float math, science, english, avg;
+
+    printf("Enter marks in Math, Science and English: ");
+    scanf("%f %f %f", &math, &science, &english);
+
+    avg = (math + science + english) / 3;
+
+    printf("Average Marks = %.2f\n", avg);
+
+    if (avg >= 90.0)
+    {
+        printf("Grade = A");
+    }
+    else if (avg >= 75.0)
+    {
+        printf("Grade = B");
+    }
+    else if (avg >= 50.0)
+    {
+        printf("Grade = C");
+    }
+    else
+    {
+        printf("Grade = F");
+    }
+
+    return 0;
+}
 # Output:
+<img width="580" height="157" alt="image" src="https://github.com/user-attachments/assets/5a0ea93b-c7c5-4a09-a1e4-9e436ced2f4a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +122,23 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int i, num = 15;
+
+    for (i = 1; i <= 10; i++)
+    {
+        printf("%d x %d = %d\n", num, i, num * i);
+    }
+
+    return 0;
+}
 # Output:
+<img width="453" height="446" alt="image" src="https://github.com/user-attachments/assets/e8adfaf5-c8d9-47ae-9abd-30f988668862" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +181,45 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int n, i, flag = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    if (n <= 1)
+    {
+        flag = 1;
+    }
+    else
+    {
+        for (i = 2; i <= n / 2; i++)
+        {
+            if (n % i == 0)
+            {
+                flag = 1;
+                break;
+            }
+        }
+    }
+
+    if (flag == 0)
+    {
+        printf("%d is a Prime number", n);
+    }
+    else
+    {
+        printf("%d is not a Prime number", n);
+    }
+
+    return 0;
+}
 # Output:
+<img width="322" height="167" alt="image" src="https://github.com/user-attachments/assets/053a4303-1686-47bb-aa8c-8b0abddb9f51" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +267,35 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for (i = 1; i <= 5; i++)
+    {
+        for (j = 1; j <= 5; j++)
+        {
+            if (i == 1)
+                printf("%d", j);
+            else if (i == 5)
+                printf("%d", 6 - j);
+            else if (j == 1)
+                printf("%d", i);
+            else if (j == 5)
+                printf("%d", 6 - i);
+            else
+                printf(" ");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
 # Output:
+<img width="270" height="232" alt="image" src="https://github.com/user-attachments/assets/98175f3f-051a-46c7-bf8f-02db82dcf6bc" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +348,40 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+#Program:
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for (i = 7; i >= 0; i--)
+    {
+        for (j = i; j <= 7; j++)
+        {
+            printf("%d ", j);
+        }
+
+        printf("0 ");
+
+        for (j = 7; j >= i; j--)
+        {
+            if (j == 7)
+                continue;
+
+            printf("%d ", j);
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
+}
+#Output:
+<img width="310" height="201" alt="image" src="https://github.com/user-attachments/assets/b48fad0e-2aa5-4d8e-a9d1-43a7fb8968cb" />
+
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
